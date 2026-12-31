@@ -623,5 +623,10 @@
   "practiced": false,
   "streak": 829,
   "totalXp": 89043
+ },
+ "2026-12-31": {
+  "practiced": true,
+  "streak": 830,
+  "totalXp": 89086
  }
 }
